@@ -111,8 +111,11 @@ public class Main2 {
 
         Account acc = new Account("12345", "Meerim", 1000);
         System.out.println("Account Number: " + acc.getAccountNumber());
+        acc.setAccountNumber("67777");
         System.out.println("Account Holder: " + acc.getAccountHolder());
+        acc.setAccountHolder("Umida");
         System.out.println("Balance: $" + acc.getBalance());
+        acc.setBalance(4555);
 
         acc.deposit(678);
         System.out.println("After deposit: ");
