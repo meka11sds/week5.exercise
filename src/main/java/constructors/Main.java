@@ -19,6 +19,9 @@ public class Main {
         Book book2 = new Book("MMM", "Meerim");
         Book book3 = new Book("HJJHH", "Umida", 560);
         System.out.println(book1.getTitle() + ", " + book1.getAuthor() + ", " + book1.getPrice());
+        book1.setTitle("OOOO");
+        book1.setAuthor("Adilet");
+        book1.setPrice(450);
         System.out.println(book2.getTitle() + ", " + book2.getAuthor() + ", " + book2.getPrice());
         System.out.println(book3.getTitle() + ", " + book3.getAuthor() + ", " + book3.getPrice());
         System.out.println();
@@ -30,7 +33,7 @@ public class Main {
         System.out.println();
 
         Rectangle rectangle1 = new Rectangle(10, 5);
-        Rectangle rectangle2 = new Rectangle(rectangle1); // копируем r1
+        Rectangle rectangle2 = new Rectangle(rectangle1); 
         rectangle1.print();
         rectangle2.print();
         System.out.println();
